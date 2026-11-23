@@ -1,6 +1,9 @@
 <div align="center">
 
-# Dogmatiq Agent Configuration
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://dogmatiq.io/res/img/dynamic/repo/agent-config/banner/dark.svg">
+  <img alt="Dogmatiq agent-config" src="https://dogmatiq.io/res/img/dynamic/repo/agent-config/banner/light.svg" height="44">
+</picture>
 
 AI agent skills for Dogma and Dogmatiq projects, packaged for [APM].
 
