@@ -10,6 +10,14 @@ The format is based on [Keep a Changelog], and this project adheres to
 [keep a changelog]: https://keepachangelog.com/en/1.0.0/
 [semantic versioning]: https://semver.org/spec/v2.0.0.html
 
+## [Unreleased]
+
+### Changed
+
+- The `writing-adrs` skill's notices for proposed, superseded, and deprecated
+  ADRs no longer use the passive voice or directional language, so that ADRs
+  that include them pass the Ghalactic Vale styles.
+
 ## [1.3.0] - 2026-11-14
 
 ### Added
