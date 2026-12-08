@@ -24,16 +24,16 @@ shown there.
 
 For Proposed ADRs, add after this section:
 > [!NOTE]
-> This decision has not yet been accepted and is subject to change.
+> This decision is still a proposal, and it may change.
 
 For Superseded ADRs, add after this section:
 > [!WARNING]
-> This decision has been superseded. Refer to the replacement ADR(s) listed
-> above.
+> A later decision replaces this one. Refer to the replacement ADRs in the
+> Status section.
 
 For Deprecated ADRs, add after this section:
 > [!WARNING]
-> This decision has been deprecated and is no longer applicable.
+> This decision no longer applies, and no other decision replaces it.
 -->
 
 ## Context
